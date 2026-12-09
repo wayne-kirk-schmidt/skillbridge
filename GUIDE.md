@@ -2,8 +2,6 @@
 
 # Universal guide
 
-**Draft — examples, not verified execution.**
-
 ```text
 /bridge assess Wayne.CV.pdf Job-JD.pdf
 /bridge assess Wayne.CV.pdf Terraform
