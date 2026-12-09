@@ -14,9 +14,10 @@ The repository remains the authoritative source; no installation archive is dist
 ## 2. Install
 
 1. Open ChatGPT and select **Plugins** in the sidebar, then **Skills** in the Plugin Directory, if available.
-2. Use the available skill editor or **Add → Create with chat** to provision SKILL.md as the entry point and the six core files as supporting resources, preserving the `core/` paths. If the host supports selecting a local skill folder, select the prepared `bridge/` folder instead.
-3. Follow the actual scan, review and installation prompts. Do not bypass a blocked scan. Keep the skill private.
-4. Confirm the installed skill is named `bridge` and all six complete core files are accessible.
+2. Use the available skill editor or **Add → Create with chat** to provision SKILL.md as the entry point and the six core files as supporting resources, preserving the `core/` paths.
+3. If the host supports selecting a local skill folder, select the prepared `bridge/` folder instead.
+4. Follow the actual scan, review and installation prompts. Do not bypass a blocked scan. Keep the skill private.
+5. Confirm the installed skill is named `bridge` and all six complete core files are accessible.
 
 If the interface requires an archive or cannot preserve the resources, record BLOCKED and review the installation mechanism separately. 
 **Do not substitute summaries.**
