@@ -2,8 +2,6 @@
 
 # BRIDGE — From Requirements to Readiness
 
-**Identify the gaps. Build the skills. Demonstrate the competency.**
-
 ## Why do this? — Making Opportunity Accessible
 
 Everyone has the potential to grow, but knowing what to learn, how to learn it, and whether we have learned enough remains a challenge.
