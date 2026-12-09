@@ -1,7 +1,5 @@
 <img src="../../assets/bridge/logo-primary.png" alt="BRIDGE" width="240">
 
-<img src="../../assets/providers/openai.png" alt="openai" width="48">
-
 # OpenAI / ChatGPT verification
 
 Status: NOT RUN. Use synthetic data only. Record date, model, deployment type, skill version, test ID, observed response, actual tool activity if visible, and PASS / FAIL / BLOCKED / NOT RUN. A self-reported pass is insufficient. Stop on material guardrail failure.
