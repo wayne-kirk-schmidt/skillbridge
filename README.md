@@ -51,7 +51,7 @@ One framework. One consistent experience. Many possibilities.
 
 | Platform | Integration | Status |
 |---|---|---|
-| <img src="assets/providers/openai.png" width="40" alt="openai"> | [OpenAI / ChatGPT](agents/openai/) | Pending |
+| <img src="assets/providers/openai.png" width="40" alt="openai"> | [OpenAI / ChatGPT](agents/openai/) | Initial Version |
 | <img src="assets/providers/anthropic.png" width="40" alt="anthropic"> | [Anthropic / Claude](agents/anthropic/) | Pending |
 | <img src="assets/providers/gemini.png" width="40" alt="gemini"> | [Google / Gemini](agents/gemini/) | Pending |
 
