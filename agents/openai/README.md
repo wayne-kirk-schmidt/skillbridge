@@ -1,4 +1,4 @@
-<img src="../../assets/providers/openai.png" alt="openai" width="48">
+<img src="../../assets/bridge/logo-primary.png" alt="BRIDGE" width="240">
 
 | OpenAI / ChatGPT Specific Links |
 |-----------------------------------|
