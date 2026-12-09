@@ -1,7 +1,5 @@
 <img src="../../assets/bridge/logo-primary.png" alt="BRIDGE" width="240">
 
-<img src="../../assets/providers/openai.png" alt="openai" width="48">
-
 # OpenAI / ChatGPT installation
 
 ## 1. Prepare
