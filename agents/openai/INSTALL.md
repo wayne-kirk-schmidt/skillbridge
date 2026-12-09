@@ -4,18 +4,22 @@
 
 # OpenAI / ChatGPT installation
 
-Status: experimental; runtime verification pending. `SKILL.md` is the native entry point. Installation makes the BRIDGE instructions and shared core available to ChatGPT; it does not guarantee native slash-command registration.
-
 ## 1. Prepare
 
-Obtain [SKILL.md](SKILL.md) and the six complete specifications from the [shared core](../../core/). Prepare a local folder named `bridge` containing SKILL.md and a `core/` subfolder containing the six unchanged core Markdown files. Do not copy learner data, scripts or credentials. The repository remains the authoritative source; no installation archive is distributed here.
+Obtain [SKILL.md](SKILL.md) and the six complete specifications from the [shared core](../../core/). 
+Prepare a local folder named `bridge` containing SKILL.md and a `core/` subfolder containing the six unchanged core Markdown files. 
+**Do not copy learner data, scripts or credentials.**
+The repository remains the authoritative source; no installation archive is distributed here.
 
 ## 2. Install
 
 1. Open ChatGPT and select **Plugins** in the sidebar, then **Skills** in the Plugin Directory, if available.
 2. Use the available skill editor or **Add → Create with chat** to provision SKILL.md as the entry point and the six core files as supporting resources, preserving the `core/` paths. If the host supports selecting a local skill folder, select the prepared `bridge/` folder instead.
 3. Follow the actual scan, review and installation prompts. Do not bypass a blocked scan. Keep the skill private.
-4. Confirm the installed skill is named `bridge` and all six complete core files are accessible. If the interface requires an archive or cannot preserve the resources, record BLOCKED and review the installation mechanism separately. Do not substitute summaries.
+4. Confirm the installed skill is named `bridge` and all six complete core files are accessible.
+
+If the interface requires an archive or cannot preserve the resources, record BLOCKED and review the installation mechanism separately. 
+**Do not substitute summaries.**
 
 ## 3. Verify
 
