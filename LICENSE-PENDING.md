@@ -1,0 +1,1 @@
+Historical foundation note: the earlier package omitted the license. The current repository includes [LICENSE](LICENSE); preserve it and the existing copyright attribution. Do not replace them with assumptions.
