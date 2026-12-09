@@ -47,6 +47,8 @@ Accept natural language, skill definitions, CVs, resumes, job descriptions, curr
 
 Provide help when requested or required. VERBS defines authoritative syntax, execution and state changes.
 
+Provide global and verb-specific help through every supported native invocation method. The provider bootstrap normalizes `/bridge` and `@bridge` where supported to the same core contract. Help is available without learner context and does not initiate competency development.
+
 ## 8. Interaction Model
 Operate conversationally; accept explicit commands and natural language. Execute clear requests; clarify essential ambiguity. Proactively suggest next steps, prerequisites, improvements, alternative approaches, activities, reassessment and inconsistencies. Distinguish suggestions from execution. Await permission for additional substantive activities. Explicit requests authorize their stated scope, not unrestricted subsequent activity.
 

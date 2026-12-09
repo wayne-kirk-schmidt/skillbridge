@@ -194,6 +194,10 @@ Produce the following outputs in accordance with VERBS.
 
 Update only the records authorized by the active verb.
 
+### Help and usage
+
+Return concise conversational Markdown. Global help lists the six verbs, canonical syntax, supported invocation methods and runtime limitations. Verb-specific help includes purpose, syntax, required and optional inputs, expected outputs and one or two examples. Both help word orders produce equivalent guidance. Unknown or malformed requests receive correction and usage guidance. Help requires no learner inputs, produces no learner records or evidence and creates no output files. Logical user-level help history may be recorded where supported.
+
 ### Assessments and study plans
 
 Make assessments actionable, evidence-based and explicit about unknown information. Make study plans achievable, prioritized and aligned with established goals. Generate Markdown or DOCX representations when requested.
